@@ -1,0 +1,24 @@
+Enter student name: 
+Ananya
+Enter daily budget: 
+1000
+Enter food expense: 
+400
+Enter travel expense: 
+200
+Enter study expense: 
+200
+Enter other expense: 
+200
+
+---------- DAILY EXPENSE REPORT ----------
+Student Name      : Ananya
+Daily Budget      : 1000.0
+Food Expense      : 400.0
+Travel Expense    : 200.0
+Study Expense     : 200.0
+Other Expense     : 200.0
+Total Expense     : 1000.0
+Remaining Amount  : 0.0
+Budget Status     : Budget Fully Used
+------------------------------------------
